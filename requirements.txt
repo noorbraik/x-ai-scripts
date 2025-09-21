@@ -1,0 +1,6 @@
+psycopg2
+loguru
+dotenv
+google-generativeai
+pandas
+psycopg2-binary
